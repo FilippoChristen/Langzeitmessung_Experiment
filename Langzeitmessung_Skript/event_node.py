@@ -270,7 +270,7 @@ CONFIG_KEYS = {
     "geophone": ("enabled", "sample_rate_sps", "gain", "filter", "mode", "duty_cycle", "threshold_uv"),
     "geophone_recording": ("sample_rate_sps", "gain", "filter", "mode", "duty_cycle"),
     "recording": ("seconds",),
-    "recovery": ("timeout_s", "backoff_first_s", "backoff_second_s"),
+    "recovery": ("timeout_s", "backoff_first_s", "backoff_second_s", "backoff_subsequent_s"),
     "aad": ("standby", "transmission_correction_ms", "contact_window_s", "retry_interval_s"),
     "battery": ("low_warning_mv", "cutoff_mv", "cutoff_delay_s"),
     "halow": ("enabled", "ssid", "password", "country", "bssid"),
