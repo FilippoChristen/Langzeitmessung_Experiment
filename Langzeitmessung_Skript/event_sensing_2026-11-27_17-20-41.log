@@ -1,0 +1,174 @@
+2026-11-27 17:09:13 CET | HE-E956678F8A | EVENT #850 | OK | GEO | 2.0s | Stored: 2 | Remaining: 184694
+=== NODE CONFIGURATION: HE-E956678F8A ===
+
+[config]
+version = 1
+
+[mic1]
+enabled = false
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+[geophone]
+enabled = true
+sample_rate_sps = 2400.000
+gain = 128
+filter = sinc3
+mode = duty_cycle
+duty_cycle = 1/16
+threshold_uv = 10000
+
+[geophone_recording]
+sample_rate_sps = 500.000
+gain = 128
+filter = sinc3
+mode = continuous
+duty_cycle = off
+
+[recording]
+seconds = 2
+
+[aad]
+standby = true
+transmission_correction_ms = 0
+contact_window_s = 5
+retry_interval_s = 1000
+
+[battery]
+low_warning_mv = 3400
+cutoff_mv = 3200
+cutoff_delay_s = 10
+
+[halow]
+enabled = true
+ssid = halowlink2-7e17
+country = EU
+bssid = 50:2E:91:D2:CC:10
+
+[network]
+mode = dhcp
+ip = 192.168.12.112
+netmask = 255.255.255.0
+gateway = 192.168.12.157
+dns = 8.8.8.8
+
+[event]
+server_ip = 192.168.12.157
+port = 5005
+
+[storage]
+sd_size = 0
+recording_size_per_second = 82000
+
+[node]
+nickname = 6
+
+[mic2]
+enabled = false
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+=== EVENT LOG ===
+2026-11-27 17:21:48 CET | HE-E956678F8A | ARMED
+2026-11-27 17:35:47 CET | HE-E956678F8A | EVENT #851 | OK | GEO | 2.0s | Stored: 3 | Remaining: 184693
+=== NODE CONFIGURATION: HE-E956678F8A ===
+
+[config]
+version = 1
+
+[mic1]
+enabled = true
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+[geophone]
+enabled = true
+sample_rate_sps = 2400.000
+gain = 128
+filter = sinc3
+mode = duty_cycle
+duty_cycle = 1/16
+threshold_uv = 300
+
+[geophone_recording]
+sample_rate_sps = 500.000
+gain = 128
+filter = sinc3
+mode = continuous
+duty_cycle = off
+
+[recording]
+seconds = 2
+
+[aad]
+standby = true
+transmission_correction_ms = 0
+contact_window_s = 5
+retry_interval_s = 1000
+
+[battery]
+low_warning_mv = 3400
+cutoff_mv = 3200
+cutoff_delay_s = 10
+
+[halow]
+enabled = true
+ssid = halowlink2-7e17
+country = EU
+bssid = 50:2E:91:D2:CC:10
+
+[network]
+mode = dhcp
+ip = 192.168.12.112
+netmask = 255.255.255.0
+gateway = 192.168.12.157
+dns = 8.8.8.8
+
+[event]
+server_ip = 192.168.12.157
+port = 5005
+
+[storage]
+sd_size = 0
+recording_size_per_second = 82000
+
+[node]
+nickname = 6
+
+[mic2]
+enabled = true
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+=== EVENT LOG ===
+2026-11-27 18:07:55 CET | HE-E956678F8A | ARMED
+2026-11-27 18:08:04 CET | HE-E956678F8A | EVENT #852 | OK | MIC1 | 2.0s | Stored: 4 | Remaining: 184692
+2026-11-27 18:08:14 CET | HE-E956678F8A | EVENT #853 | OK | GEO | 2.0s | Stored: 5 | Remaining: 184691
+2026-11-27 18:08:19 CET | HE-E956678F8A | EVENT #854 | OK | GEO | 2.0s | Stored: 6 | Remaining: 184690
+2026-11-27 18:08:22 CET | HE-E956678F8A | EVENT #855 | OK | MIC1+GEO | 2.0s | Stored: 7 | Remaining: 184689
+2026-11-27 18:08:43 CET | HE-E956678F8A | EVENT #856 | OK | GEO | 2.0s | Stored: 8 | Remaining: 184688
+2026-11-27 18:09:16 CET | HE-E956678F8A | EVENT #857 | OK | MIC1+MIC2+GEO | 2.0s | Stored: 9 | Remaining: 184687

@@ -1,0 +1,132 @@
+=== NODE CONFIGURATION: HE-E956678F8A ===
+
+[config]
+version = 1
+
+[mic1]
+enabled = true
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+[geophone]
+enabled = true
+sample_rate_sps = 2400.000
+gain = 128
+filter = sinc3
+mode = duty_cycle
+duty_cycle = 1/16
+threshold_uv = 300
+
+[geophone_recording]
+sample_rate_sps = 500.000
+gain = 128
+filter = sinc3
+mode = continuous
+duty_cycle = off
+
+[recording]
+seconds = 2
+
+[recovery]
+timeout_s = 30
+backoff_first_s = 600
+backoff_second_s = 3600
+
+[aad]
+standby = true
+transmission_correction_ms = 0
+contact_window_s = 5
+retry_interval_s = 14400
+
+[battery]
+low_warning_mv = 3400
+cutoff_mv = 3200
+cutoff_delay_s = 10
+
+[halow]
+enabled = true
+ssid = halowlink2-7e17
+country = EU
+bssid = 50:2E:91:D2:CC:10
+
+[network]
+mode = dhcp
+ip = 192.168.12.112
+netmask = 255.255.255.0
+gateway = 192.168.12.157
+dns = 8.8.8.8
+
+[event]
+server_ip = 192.168.12.157
+port = 5005
+
+[storage]
+sd_size = 0
+recording_size_per_second = 82000
+
+[node]
+nickname = 6
+
+[mic2]
+enabled = true
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+=== EVENT LOG ===
+2026-11-27 18:33:39 CET | HE-E956678F8A | ARMED
+2026-11-27 18:34:12 CET | HE-E956678F8A | EVENT #858 | OK | GEO | 2.0s | Stored: 10 | Remaining: 184686
+2026-11-27 18:34:25 CET | HE-E956678F8A | EVENT #859 | OK | MIC1+MIC2 | 2.0s | Stored: 11 | Remaining: 184685
+2026-11-27 18:34:30 CET | HE-E956678F8A | EVENT #860 | OK | GEO | 2.0s | Stored: 12 | Remaining: 184684
+2026-11-27 18:34:33 CET | HE-E956678F8A | EVENT #861 | OK | MIC1+MIC2+GEO | 2.0s | Stored: 13 | Remaining: 184683
+2026-11-27 18:34:48 CET | HE-E956678F8A | EVENT #862 | OK | GEO | 2.0s | Stored: 14 | Remaining: 184682
+2026-11-27 18:34:53 CET | HE-E956678F8A | EVENT #863 | OK | MIC1 | 2.0s | Stored: 15 | Remaining: 184681
+2026-11-27 18:35:00 CET | HE-E956678F8A | EVENT #864 | OK | MIC1+MIC2 | 2.0s | Stored: 16 | Remaining: 184680
+2026-11-27 18:35:17 CET | HE-E956678F8A | EVENT #865 | OK | GEO | 2.0s | Stored: 17 | Remaining: 184679
+2026-11-27 18:36:01 CET | HE-E956678F8A | EVENT #866 | OK | GEO | 2.0s | Stored: 18 | Remaining: 184678
+2026-11-27 18:36:18 CET | HE-E956678F8A | EVENT #867 | OK | GEO | 2.0s | Stored: 19 | Remaining: 184677
+2026-11-27 18:36:32 CET | HE-E956678F8A | EVENT #868 | OK | MIC1+MIC2 | 2.0s | Stored: 20 | Remaining: 184676
+2026-11-27 18:37:11 CET | HE-E956678F8A | EVENT #869 | OK | GEO | 2.0s | Stored: 21 | Remaining: 184675
+2026-11-27 18:37:25 CET | HE-E956678F8A | EVENT #870 | OK | MIC1+MIC2 | 2.0s | Stored: 22 | Remaining: 184674
+2026-11-27 18:38:04 CET | HE-E956678F8A | EVENT #871 | OK | GEO | 2.0s | Stored: 23 | Remaining: 184673
+2026-11-27 18:38:11 CET | HE-E956678F8A | EVENT #872 | OK | MIC1+MIC2 | 2.0s | Stored: 24 | Remaining: 184672
+2026-11-27 18:41:16 CET | HE-E956678F8A | EVENT #873 | OK | GEO | 2.0s | Stored: 25 | Remaining: 184671
+2026-11-27 18:41:20 CET | HE-E956678F8A | EVENT #874 | OK | GEO | 2.0s | Stored: 26 | Remaining: 184670
+2026-11-27 18:41:54 CET | HE-E956678F8A | EVENT #875 | OK | GEO | 2.0s | Stored: 27 | Remaining: 184669
+2026-11-27 19:01:43 CET | HE-E956678F8A | EVENT #876 | OK | GEO | 2.0s | Stored: 28 | Remaining: 184668
+2026-11-27 19:01:42 CET | HE-E956678F8A | EVENT #877 | OK | MIC1+MIC2+GEO | 2.0s | Stored: 29 | Remaining: 184667
+2026-11-27 19:03:56 CET | HE-E956678F8A | EVENT #878 | OK | MIC1+MIC2+GEO | 2.0s | Stored: 30 | Remaining: 184666
+2026-11-27 19:04:08 CET | HE-E956678F8A | EVENT #879 | OK | GEO | 2.0s | Stored: 31 | Remaining: 184665
+2026-11-27 19:04:13 CET | HE-E956678F8A | EVENT #880 | OK | MIC1+MIC2 | 2.0s | Stored: 32 | Remaining: 184664
+2026-11-27 19:04:55 CET | HE-E956678F8A | EVENT #881 | OK | MIC1+MIC2 | 2.0s | Stored: 33 | Remaining: 184663
+2026-11-27 19:05:05 CET | HE-E956678F8A | EVENT #882 | OK | GEO | 2.0s | Stored: 34 | Remaining: 184662
+2026-11-27 19:05:09 CET | HE-E956678F8A | EVENT #883 | OK | MIC1+MIC2 | 2.0s | Stored: 35 | Remaining: 184661
+2026-11-27 19:05:31 CET | HE-E956678F8A | EVENT #884 | OK | GEO | 2.0s | Stored: 36 | Remaining: 184660
+2026-11-27 19:05:55 CET | HE-E956678F8A | EVENT #885 | OK | MIC2 | 2.0s | Stored: 37 | Remaining: 184659
+2026-11-27 19:07:06 CET | HE-E956678F8A | EVENT #886 | OK | GEO | 2.0s | Stored: 38 | Remaining: 184658
+2026-11-27 19:07:37 CET | HE-E956678F8A | EVENT #887 | OK | GEO | 2.0s | Stored: 39 | Remaining: 184657
+2026-11-27 19:08:23 CET | HE-E956678F8A | EVENT #888 | OK | GEO | 2.0s | Stored: 40 | Remaining: 184656
+2026-11-27 19:09:36 CET | HE-E956678F8A | EVENT #889 | OK | GEO | 2.0s | Stored: 41 | Remaining: 184655
+2026-11-27 19:09:43 CET | HE-E956678F8A | EVENT #890 | OK | MIC1+MIC2+GEO | 2.0s | Stored: 42 | Remaining: 184654
+2026-11-27 19:12:40 CET | HE-E956678F8A | EVENT #891 | OK | GEO | 2.0s | Stored: 43 | Remaining: 184653
+2026-11-27 19:12:43 CET | HE-E956678F8A | EVENT #892 | OK | GEO | 2.0s | Stored: 44 | Remaining: 184652
+2026-11-27 19:14:15 CET | HE-E956678F8A | EVENT #893 | OK | MIC1+GEO | 2.0s | Stored: 45 | Remaining: 184651
+2026-11-27 19:15:06 CET | HE-E956678F8A | EVENT #894 | OK | GEO | 2.0s | Stored: 46 | Remaining: 184650
+2026-11-27 19:15:10 CET | HE-E956678F8A | EVENT #895 | OK | GEO | 2.0s | Stored: 47 | Remaining: 184649
+2026-11-27 19:16:31 CET | HE-E956678F8A | EVENT #896 | OK | GEO | 2.0s | Stored: 48 | Remaining: 184648
+2026-11-27 19:17:47 CET | HE-E956678F8A | EVENT #897 | OK | MIC1+MIC2+GEO | 2.0s | Stored: 49 | Remaining: 184647
+2026-11-27 19:22:06 CET | HE-E956678F8A | EVENT #898 | OK | GEO | 2.0s | Stored: 50 | Remaining: 184646
+2026-11-27 19:22:14 CET | HE-E956678F8A | EVENT #899 | OK | MIC1+MIC2+GEO | 2.0s | Stored: 51 | Remaining: 184645
+2026-11-27 20:23:49 CET | HE-E956678F8A | EVENT #900 | OK | GEO | 2.0s | Stored: 52 | Remaining: 184644
+2026-11-27 20:35:51 CET | HE-E956678F8A | EVENT #901 | OK | GEO | 2.0s | Stored: 53 | Remaining: 184643

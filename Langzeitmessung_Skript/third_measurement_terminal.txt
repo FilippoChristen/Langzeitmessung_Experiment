@@ -1,0 +1,305 @@
+event> 
+HE-E956678F8A: ready. Run: ping 6
+ping 6
+{
+  "protocol": "ED1",
+  "node": "HE-E956678F8A",
+  "boot": "HE-E956678F8A-456",
+  "seq": 1795799953610119,
+  "result": "PONG",
+  "recording_error": "NONE",
+  "nickname": "6",
+  "arm_remaining_s": 0,
+  "state": "WAIT_COMMAND",
+  "gnss_initialized": 0,
+  "gnss_locked": 0,
+  "mic0_ok": 1,
+  "mic1_ok": 1,
+  "seismic_ok": 1,
+  "sd_selftest_ok": 1,
+  "halow_ready": 1,
+  "packet_test_ok": 1,
+  "ble": "OFF",
+  "csi": "OFF",
+  "internal_sensing": "OFF",
+  "event_trigger": "DISARMED",
+  "time_synchronized": 1,
+  "errors": 0,
+  "event_pending": 0,
+  "event_tx_attempts": 0
+}
+event> config 6 set config.ini
+6: configuration active in RAM; use config 6 apply to save to SD
+event> config 6 show
+6: active configuration (RAM)
+config.version                              1
+mic1.enabled                                true
+mic1.mode                                   analog
+mic1.analog_threshold                       9
+mic1.analog_lpf                             1
+mic1.floor                                  22
+mic1.absolute_threshold                     275
+mic1.relative_threshold                     36
+mic1.relative_pulse_min                     0
+mic1.absolute_pulse_min                     0
+geophone.enabled                            true
+geophone.sample_rate_sps                    2400.000
+geophone.gain                               128
+geophone.filter                             sinc3
+geophone.mode                               duty_cycle
+geophone.duty_cycle                         1/16
+geophone.threshold_uv                       300
+geophone_recording.sample_rate_sps          500.000
+geophone_recording.gain                     128
+geophone_recording.filter                   sinc3
+geophone_recording.mode                     continuous
+geophone_recording.duty_cycle               off
+recording.seconds                           2
+recovery.timeout_s                          30
+recovery.backoff_first_s                    600
+recovery.backoff_second_s                   3600
+aad.standby                                 true
+aad.transmission_correction_ms              0
+aad.contact_window_s                        5
+aad.retry_interval_s                        14400
+battery.low_warning_mv                      3400
+battery.cutoff_mv                           3200
+battery.cutoff_delay_s                      10
+halow.enabled                               true
+halow.ssid                                  halowlink2-7e17
+halow.password                              ********
+halow.country                               EU
+halow.bssid                                 50:2E:91:D2:CC:10
+network.mode                                dhcp
+network.ip                                  192.168.12.112
+network.netmask                             255.255.255.0
+network.gateway                             192.168.12.157
+network.dns                                 8.8.8.8
+event.server_ip                             192.168.12.157
+event.port                                  5005
+storage.sd_size                             0
+storage.recording_size_per_second           82000
+node.nickname                               6
+mic2.enabled                                true
+mic2.mode                                   analog
+mic2.analog_threshold                       9
+mic2.analog_lpf                             1
+mic2.floor                                  22
+mic2.absolute_threshold                     275
+mic2.relative_threshold                     36
+mic2.relative_pulse_min                     0
+mic2.absolute_pulse_min                     0
+event> arm 6
+{
+  "protocol": "ED1",
+  "node": "HE-E956678F8A",
+  "boot": "HE-E956678F8A-456",
+  "seq": 1795799953610289,
+  "result": "EVENT_TRIGGER_ARMED",
+  "recording_error": "NONE",
+  "nickname": "6",
+  "arm_remaining_s": 0,
+  "state": "EVENT_MONITORING",
+  "gnss_initialized": 0,
+  "gnss_locked": 0,
+  "mic0_ok": 1,
+  "mic1_ok": 1,
+  "seismic_ok": 1,
+  "sd_selftest_ok": 1,
+  "halow_ready": 1,
+  "packet_test_ok": 1,
+  "ble": "OFF",
+  "csi": "OFF",
+  "internal_sensing": "OFF",
+  "event_trigger": "ARMED",
+  "time_synchronized": 1,
+  "standby_enabled": 1,
+  "radio_mode": "wnm",
+  "wnm_depth": "retained",
+  "seconds": 2,
+  "threshold": 4,
+  "lpf": 1,
+  "errors": 0,
+  "event_pending": 0,
+  "event_tx_attempts": 0,
+  "aad_clock_hz": 0,
+  "aad_config": [
+    [
+      1,
+      0,
+      9,
+      1,
+      22,
+      275,
+      36,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      9,
+      1,
+      22,
+      275,
+      36,
+      0,
+      0
+    ]
+  ]
+}
+event> 
+HE-E956678F8A: attempting event sleep (wnm, retained); RTT confirms EVENT_SLEEP established.
+
+HE-E956678F8A: event 858, SD session 858, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:34:12.334+01:00 [IMPRECISE], battery=unavailable, SD estimate=30288574912 bytes / 184686 events, completed=10
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[1, 1] (since boot)
+
+HE-E956678F8A: event 859, SD session 859, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T18:34:25.656+01:00 [IMPRECISE], battery=unavailable, SD estimate=30288410912 bytes / 184685 events, completed=11
+
+HE-E956678F8A: event 860, SD session 860, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:34:30.848+01:00 [IMPRECISE], battery=unavailable, SD estimate=30288246912 bytes / 184684 events, completed=12
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[2, 2] (since boot)
+
+HE-E956678F8A: event 861, SD session 861, recording_ok=1, recording_error=NONE, trigger=MIC+GEO, microphone_mask=3, Switzerland=2026-11-27T18:34:33.853+01:00 [IMPRECISE], battery=unavailable, SD estimate=30288082912 bytes / 184683 events, completed=13
+
+HE-E956678F8A: event 862, SD session 862, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:34:48.034+01:00 [IMPRECISE], battery=unavailable, SD estimate=30287918912 bytes / 184682 events, completed=14
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=1, counts MIC1/MIC2=[3, 2] (since boot)
+
+HE-E956678F8A: event 863, SD session 863, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=1, Switzerland=2026-11-27T18:34:53.172+01:00 [IMPRECISE], battery=unavailable, SD estimate=30287754912 bytes / 184681 events, completed=15
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[4, 3] (since boot)
+
+HE-E956678F8A: event 864, SD session 864, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T18:35:00.314+01:00 [IMPRECISE], battery=unavailable, SD estimate=30287590912 bytes / 184680 events, completed=16
+
+HE-E956678F8A: event 865, SD session 865, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:35:17.136+01:00 [IMPRECISE], battery=unavailable, SD estimate=30287426912 bytes / 184679 events, completed=17
+
+HE-E956678F8A: event 866, SD session 866, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:36:01.327+01:00 [IMPRECISE], battery=unavailable, SD estimate=30287262912 bytes / 184678 events, completed=18
+
+HE-E956678F8A: event 867, SD session 867, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:36:18.331+01:00 [IMPRECISE], battery=unavailable, SD estimate=30287098912 bytes / 184677 events, completed=19
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[5, 4] (since boot)
+
+HE-E956678F8A: event 868, SD session 868, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T18:36:32.984+01:00 [IMPRECISE], battery=unavailable, SD estimate=30286934912 bytes / 184676 events, completed=20
+
+HE-E956678F8A: event 869, SD session 869, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:37:11.905+01:00 [IMPRECISE], battery=unavailable, SD estimate=30286770912 bytes / 184675 events, completed=21
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[6, 5] (since boot)
+
+HE-E956678F8A: event 870, SD session 870, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T18:37:25.951+01:00 [IMPRECISE], battery=unavailable, SD estimate=30286606912 bytes / 184674 events, completed=22
+
+HE-E956678F8A: event 871, SD session 871, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:38:04.367+01:00 [IMPRECISE], battery=unavailable, SD estimate=30286442912 bytes / 184673 events, completed=23
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[7, 6] (since boot)
+
+HE-E956678F8A: event 872, SD session 872, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T18:38:11.923+01:00 [IMPRECISE], battery=unavailable, SD estimate=30286278912 bytes / 184672 events, completed=24
+
+HE-E956678F8A: event 873, SD session 873, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:41:16.114+01:00 [IMPRECISE], battery=unavailable, SD estimate=30286114912 bytes / 184671 events, completed=25
+
+HE-E956678F8A: event 874, SD session 874, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:41:20.801+01:00 [IMPRECISE], battery=unavailable, SD estimate=30285950912 bytes / 184670 events, completed=26
+
+HE-E956678F8A: event 875, SD session 875, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T18:41:54.639+01:00 [IMPRECISE], battery=unavailable, SD estimate=30285786912 bytes / 184669 events, completed=27
+
+HE-E956678F8A: event 876, SD session 876, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:01:43.914+01:00 [IMPRECISE], battery=unavailable, SD estimate=30285622912 bytes / 184668 events, completed=28
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[8, 7] (since boot)
+
+HE-E956678F8A: event 877, SD session 877, recording_ok=1, recording_error=NONE, trigger=MIC+GEO, microphone_mask=3, Switzerland=2026-11-27T19:01:42.004+01:00 [IMPRECISE], battery=unavailable, SD estimate=30285458912 bytes / 184667 events, completed=29
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[9, 8] (since boot)
+
+HE-E956678F8A: event 878, SD session 878, recording_ok=1, recording_error=NONE, trigger=MIC+GEO, microphone_mask=3, Switzerland=2026-11-27T19:03:56.784+01:00 [IMPRECISE], battery=unavailable, SD estimate=30285294912 bytes / 184666 events, completed=30
+
+HE-E956678F8A: event 879, SD session 879, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:04:08.739+01:00 [IMPRECISE], battery=unavailable, SD estimate=30285130912 bytes / 184665 events, completed=31
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[10, 9] (since boot)
+
+HE-E956678F8A: event 880, SD session 880, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T19:04:13.005+01:00 [IMPRECISE], battery=unavailable, SD estimate=30284966912 bytes / 184664 events, completed=32
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[11, 10] (since boot)
+
+HE-E956678F8A: event 881, SD session 881, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T19:04:55.249+01:00 [IMPRECISE], battery=unavailable, SD estimate=30284802912 bytes / 184663 events, completed=33
+
+HE-E956678F8A: event 882, SD session 882, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:05:05.099+01:00 [IMPRECISE], battery=unavailable, SD estimate=30284638912 bytes / 184662 events, completed=34
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[12, 11] (since boot)
+
+HE-E956678F8A: event 883, SD session 883, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=3, Switzerland=2026-11-27T19:05:09.280+01:00 [IMPRECISE], battery=unavailable, SD estimate=30284474912 bytes / 184661 events, completed=35
+
+HE-E956678F8A: event 884, SD session 884, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:05:31.845+01:00 [IMPRECISE], battery=unavailable, SD estimate=30284310912 bytes / 184660 events, completed=36
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=2, counts MIC1/MIC2=[12, 12] (since boot)
+
+HE-E956678F8A: event 885, SD session 885, recording_ok=1, recording_error=NONE, trigger=MIC, microphone_mask=2, Switzerland=2026-11-27T19:05:55.916+01:00 [IMPRECISE], battery=unavailable, SD estimate=30284146912 bytes / 184659 events, completed=37
+
+HE-E956678F8A: event 886, SD session 886, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:07:06.817+01:00 [IMPRECISE], battery=unavailable, SD estimate=30283982912 bytes / 184658 events, completed=38
+
+HE-E956678F8A: event 887, SD session 887, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:07:37.243+01:00 [IMPRECISE], battery=unavailable, SD estimate=30283818912 bytes / 184657 events, completed=39
+
+HE-E956678F8A: event 888, SD session 888, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:08:23.947+01:00 [IMPRECISE], battery=unavailable, SD estimate=30283654912 bytes / 184656 events, completed=40
+
+HE-E956678F8A: event 889, SD session 889, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:09:36.330+01:00 [IMPRECISE], battery=unavailable, SD estimate=30283490912 bytes / 184655 events, completed=41
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[13, 13] (since boot)
+
+HE-E956678F8A: event 890, SD session 890, recording_ok=1, recording_error=NONE, trigger=MIC+GEO, microphone_mask=3, Switzerland=2026-11-27T19:09:43.011+01:00 [IMPRECISE], battery=unavailable, SD estimate=30283326912 bytes / 184654 events, completed=42
+
+HE-E956678F8A: event 891, SD session 891, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:12:40.937+01:00 [IMPRECISE], battery=unavailable, SD estimate=30283162912 bytes / 184653 events, completed=43
+
+HE-E956678F8A: event 892, SD session 892, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:12:43.660+01:00 [IMPRECISE], battery=unavailable, SD estimate=30282998912 bytes / 184652 events, completed=44
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=1, counts MIC1/MIC2=[14, 13] (since boot)
+
+HE-E956678F8A: event 893, SD session 893, recording_ok=1, recording_error=NONE, trigger=MIC+GEO, microphone_mask=1, Switzerland=2026-11-27T19:14:15.937+01:00 [IMPRECISE], battery=unavailable, SD estimate=30282834912 bytes / 184651 events, completed=45
+
+HE-E956678F8A: event 894, SD session 894, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:15:06.785+01:00 [IMPRECISE], battery=unavailable, SD estimate=30282670912 bytes / 184650 events, completed=46
+
+HE-E956678F8A: event 895, SD session 895, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:15:10.756+01:00 [IMPRECISE], battery=unavailable, SD estimate=30282506912 bytes / 184649 events, completed=47
+
+HE-E956678F8A: event 896, SD session 896, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:16:31.030+01:00 [IMPRECISE], battery=unavailable, SD estimate=30282342912 bytes / 184648 events, completed=48
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[15, 14] (since boot)
+
+HE-E956678F8A: event 897, SD session 897, recording_ok=1, recording_error=NONE, trigger=MIC+GEO, microphone_mask=3, Switzerland=2026-11-27T19:17:47.328+01:00 [IMPRECISE], battery=unavailable, SD estimate=30282178912 bytes / 184647 events, completed=49
+
+HE-E956678F8A: event 898, SD session 898, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T19:22:06.219+01:00 [IMPRECISE], battery=unavailable, SD estimate=30282014912 bytes / 184646 events, completed=50
+
+HE-E956678F8A: Event-Trigger WAKE DETECTED, microphone_mask=3, counts MIC1/MIC2=[16, 15] (since boot)
+
+HE-E956678F8A: event 899, SD session 899, recording_ok=1, recording_error=NONE, trigger=MIC+GEO, microphone_mask=3, Switzerland=2026-11-27T19:22:14.205+01:00 [IMPRECISE], battery=unavailable, SD estimate=30281850912 bytes / 184645 events, completed=51
+
+HE-E956678F8A: event 900, SD session 900, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T20:23:49.529+01:00 [IMPRECISE], battery=unavailable, SD estimate=30281686912 bytes / 184644 events, completed=52
+
+HE-E956678F8A: event 901, SD session 901, recording_ok=1, recording_error=NONE, trigger=GEO, microphone_mask=0, Switzerland=2026-11-27T20:35:51.497+01:00 [IMPRECISE], battery=unavailable, SD estimate=30281522912 bytes / 184643 events, completed=53
+ping 6
+HE-E956678F8A: TIMEOUT (command outcome unknown; inspect status before retrying)
+event> ip addr show
+*** Unknown syntax: ip addr show
+event> ip -a
+*** Unknown syntax: ip -a
+event> ping 6
+HE-E956678F8A: TIMEOUT (command outcome unknown; inspect status before retrying)
+event> ping 192.168.12.231
+Error: Nickname missing or ambiguous; run nodes and use a hardware ID.
+event> {
+  "HE-E956678F8A": {
+    "events": 44,
+    "successful": 44,
+    "failed": 0,
+    "duration_ms": 88000,
+    "triggers": {
+      "GEO": 27,
+      "MIC1+MIC2": 8,
+      "MIC1+MIC2+GEO": 6,
+      "MIC1": 1,
+      "MIC2": 1,
+      "MIC1+GEO": 1
+    },
+    "timestamp_quality": {
+      "UNKNOWN": 44
+    },
+    "errors": {},
+    "first_received_utc": "unavailable",
+    "last_received_utc": "unavailable"
+  }
