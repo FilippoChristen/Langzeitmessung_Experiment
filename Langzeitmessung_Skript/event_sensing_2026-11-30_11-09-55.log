@@ -1,0 +1,97 @@
+=== NODE CONFIGURATION: HE-E956678F8A ===
+
+[config]
+version = 1
+
+[mic1]
+enabled = true
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+[geophone]
+enabled = true
+sample_rate_sps = 2400.000
+gain = 128
+filter = sinc3
+mode = duty_cycle
+duty_cycle = 1/16
+threshold_uv = 300
+
+[geophone_recording]
+sample_rate_sps = 500.000
+gain = 128
+filter = sinc3
+mode = continuous
+duty_cycle = off
+
+[recording]
+seconds = 2
+
+[recovery]
+timeout_s = 30
+backoff_first_s = 600
+backoff_second_s = 3600
+
+[aad]
+standby = true
+transmission_correction_ms = 0
+contact_window_s = 5
+retry_interval_s = 1000
+
+[battery]
+low_warning_mv = 3400
+cutoff_mv = 3200
+cutoff_delay_s = 10
+
+[halow]
+enabled = true
+ssid = halowlink2-7e17
+country = EU
+bssid = 50:2E:91:D2:CC:10
+
+[network]
+mode = dhcp
+ip = 192.168.12.112
+netmask = 255.255.255.0
+gateway = 192.168.12.157
+dns = 8.8.8.8
+
+[event]
+server_ip = 192.168.12.157
+port = 5005
+
+[storage]
+sd_size = 0
+recording_size_per_second = 82000
+
+[node]
+nickname = 6
+
+[mic2]
+enabled = true
+mode = analog
+analog_threshold = 9
+analog_lpf = 1
+floor = 22
+absolute_threshold = 275
+relative_threshold = 36
+relative_pulse_min = 0
+absolute_pulse_min = 0
+
+=== EVENT LOG ===
+2026-11-30 11:10:44 CET | HE-E956678F8A | ARMED
+2026-11-30 11:10:48 CET | HE-E956678F8A | EVENT #1072 | OK | GEO | 2.0s | Stored: 224 | Remaining: 184472
+2026-11-30 11:10:53 CET | HE-E956678F8A | EVENT #1073 | OK | GEO | 2.0s | Stored: 225 | Remaining: 184471
+2026-11-30 11:10:57 CET | HE-E956678F8A | EVENT #1074 | OK | GEO | 2.0s | Stored: 226 | Remaining: 184470
+2026-11-30 11:11:02 CET | HE-E956678F8A | EVENT #1075 | OK | GEO | 2.0s | Stored: 227 | Remaining: 184469
+2026-11-30 11:11:06 CET | HE-E956678F8A | EVENT #1076 | OK | GEO | 2.0s | Stored: 228 | Remaining: 184468
+2026-11-30 11:11:10 CET | HE-E956678F8A | EVENT #1077 | OK | GEO | 2.0s | Stored: 229 | Remaining: 184467
+2026-11-30 11:11:16 CET | HE-E956678F8A | EVENT #1078 | OK | GEO | 2.0s | Stored: 230 | Remaining: 184466
+2026-11-30 11:11:19 CET | HE-E956678F8A | EVENT #1079 | OK | GEO | 2.0s | Stored: 231 | Remaining: 184465
+2026-11-30 11:11:23 CET | HE-E956678F8A | EVENT #1080 | OK | GEO | 2.0s | Stored: 232 | Remaining: 184464
